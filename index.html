@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">🍴 RestoManager</h1>
+      <ul class="nav-links">
+        <li><a href="#" onclick="showSection('about')">About</a></li>
+
+        <li><a href="#" onclick="showSection('menu')">Menu</a></li>
+        <li><a href="#" onclick="showSection('orders')">Orders</a></li>
+        <li><a href="#" onclick="showSection('reservation')">Reservations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- About Section -->
+    <!-- About Section -->
+<section id="about" class="active">
+  <h2>About Us</h2>
+  <p>Welcome to <b>RestoManager</b> — a simple restaurant management system designed to streamline your dining experience. 
+  From managing orders and reservations to keeping track of our menu, we make everything easier and faster for both staff and customers.</p>
+  
+  <p><b>Our Mission:</b> To serve delicious food with efficiency and create a smooth experience for everyone who visits our restaurant.</p>
+
+  <!-- Contact details -->
+  <h3>Contact Us</h3>
+  <p>📍 Address: 123 Food Street, Jayanagar, Bangalore - 560041</p>
+  <p>📞 Phone: +91 98765 43210</p>
+  <p>📧 Email: contact@restomanager.com</p>
+</section>
+
+
+    <!-- Menu Section -->
+    <section id="menu" >
+      <h2>Menu</h2>
+      <ul id="menu-list"></ul>
+      <button class="view-order" onclick="showSection('orders')">View My Order</button>
+    </section>
+
+    <!-- Orders Section -->
+    <section id="orders">
+      <h2>Orders</h2>
+      <ul id="order-list"></ul>
+      <p id="no-orders">No orders yet.</p>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation">
+      <h2>Table Reservation</h2>
+      <form onsubmit="reserveTable(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="number" id="guests" placeholder="Guests" min="1" required>
+        <input type="date" id="date" required>
+        <button type="submit">Reserve</button>
+      </form>
+      <div id="reservation-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Restaurant Management System</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
